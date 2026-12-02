@@ -149,6 +149,6 @@ flowchart TD
 
 ### Következő lépések
 
-* A specifikáció véglegesítése a témavezetővel
+
 * Repóstruktúra és szimulációs mag kialakítása
 * Boids szabályok és az első tesztek

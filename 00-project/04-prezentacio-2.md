@@ -6,7 +6,7 @@
 
 <!-- @slide-theme slate blue slate -->
 
-# Multi-agent szimuláció emergens viselkedés vizsgálatára
+# Emergens viselkedés vizsgálata multi-agent szimulációval
 
 <!-- @gap 3 -->
 

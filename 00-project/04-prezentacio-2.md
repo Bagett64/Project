@@ -146,7 +146,7 @@ flowchart TD
 
 <!-- @slide-theme slate blue slate -->
 
-## Nyitott kockázatok és következő lépések
+## Nyitott kockázatok
 
 \---
 
@@ -156,7 +156,6 @@ flowchart TD
 
 ### Kockázatok
 
-* Alaposabb kutatás
 * Teljesítmény nagy ágensszámnál
 * Real-time és batch mód közös motorral
 
@@ -166,10 +165,6 @@ flowchart TD
 
 <!-- @set-scale 90% -->
 
-### Következő lépések
-
-* Boids, Vicsek és Wa-Tor irodalom áttekintése
-* Repó és projektváz létrehozása
 
 
 

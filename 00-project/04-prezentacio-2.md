@@ -1,6 +1,6 @@
 \---
 
-## title: "Multi-agent szimuláció emergens viselkedés vizsgálatára"
+## title: "Emergens viselkedés vizsgálata multi-agent szimulációval"
 
 <!-- @slide Címoldal -->
 

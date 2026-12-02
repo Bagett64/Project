@@ -14,7 +14,7 @@
 
 Szerző:
 Neptun:
-Témavezető: Gábor Oláh
+Témavezető: Oláh Gábor
 Projektazonosító: 2026-OG-05
 
 \---
